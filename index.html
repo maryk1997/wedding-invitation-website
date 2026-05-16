@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lisa & Adrean</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <button class="music-btn" id="musicBtn" aria-label="Play music">
+    ♫
+  </button>
+
+  <nav class="custom-navbar">
+    <a href="#home">Home</a>
+    <a href="#story">Story</a>
+    <a href="#details">Details</a>
+    <a href="#timeline">Timeline</a>
+    <a href="#rsvp">RSVP</a>
+  </nav>
+
+  <section class="hero-section" id="home">
+    <div class="hero-content">
+      <p class="eyebrow reveal">Wedding Invitation</p>
+
+      <h1 class="hero-title">
+        <span class="name-left">Lisa</span>
+        <span class="and-word">and</span>
+        <span class="name-right">Adrean</span>
+      </h1>
+
+      <div class="hero-info reveal">
+        <p>June 14, 2026</p>
+        <span>Lake Como, Italy</span>
+      </div>
+
+      <div class="countdown reveal" id="countdown">
+        <div><strong id="days">00</strong><span>Days</span></div>
+        <div><strong id="hours">00</strong><span>Hours</span></div>
+        <div><strong id="minutes">00</strong><span>Min</span></div>
+        <div><strong id="seconds">00</strong><span>Sec</span></div>
+      </div>
+    </div>
+  </section>
+
+  <main class="main-sections">
+
+    <section class="story-section section-space" id="story">
+      <div class="section-inner story-layout">
+
+        <div class="story-text reveal">
+          <p class="section-label">Chapter One</p>
+          <h2>Our Story</h2>
+          <p>
+            Some love stories are written in the stars, some in chapters,
+            ours was written in a moment we never saw coming.
+          </p>
+          <p>
+            From the very beginning, we knew this was more than a chapter —
+            it was our forever.
+          </p>
+        </div>
+
+        <div class="couple-photo-box reveal">
+          <img src="couple.jpg" alt="Lisa and Adrean">
+        </div>
+
+      </div>
+    </section>
+
+    <section class="details-section section-space" id="details">
+      <div class="section-inner narrow">
+
+        <div class="details-content reveal">
+          <p class="section-label">The Celebration</p>
+          <h2>The Details</h2>
+
+          <div class="detail-grid">
+            <div class="detail-block">
+              <span>Ceremony</span>
+              <h3>5:00 PM</h3>
+              <p>Villa Balbiano</p>
+              <small>Lake Como, Italy</small>
+            </div>
+
+            <div class="detail-block">
+              <span>Reception</span>
+              <h3>7:00 PM</h3>
+              <p>Dinner & Toasts</p>
+              <small>Black Tie</small>
+            </div>
+          </div>
+
+          <div class="details-actions">
+            <a href="https://www.google.com/maps/search/?api=1&query=Villa+Balbiano+Lake+Como+Italy" target="_blank">
+              View Location
+            </a>
+
+            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Lisa+%26+Adrean+Wedding&dates=20260614T150000Z/20260614T210000Z&details=Wedding+celebration+at+Villa+Balbiano,+Lake+Como&location=Villa+Balbiano,+Lake+Como,+Italy" target="_blank">
+              Add to Calendar
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="timeline-section section-space" id="timeline">
+      <div class="section-inner narrow">
+
+        <div class="timeline-content reveal">
+          <p class="section-label">Wedding Day</p>
+          <h2>The Timeline</h2>
+
+          <div class="timeline-list">
+            <div class="timeline-item">
+              <span>4:00 PM</span>
+              <p>Guests Arrive</p>
+            </div>
+
+            <div class="timeline-item">
+              <span>5:00 PM</span>
+              <p>Ceremony Begins</p>
+            </div>
+
+            <div class="timeline-item">
+              <span>6:00 PM</span>
+              <p>Cocktail Hour</p>
+            </div>
+
+            <div class="timeline-item">
+              <span>7:00 PM</span>
+              <p>Dinner & Toasts</p>
+            </div>
+
+            <div class="timeline-item">
+              <span>9:00 PM</span>
+              <p>First Dance</p>
+            </div>
+
+            <div class="timeline-item">
+              <span>10:00 PM</span>
+              <p>Celebration</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="rsvp-section section-space" id="rsvp">
+      <div class="section-inner narrow">
+
+        <div class="rsvp-content reveal">
+          <p class="section-label">With Love</p>
+          <h2>Kindly Reply</h2>
+          <p class="reply-date">By May 1st, 2026</p>
+
+          <form id="rsvpForm">
+
+            <input type="text" id="guestName" placeholder="Name" required>
+            <input type="email" id="guestEmail" placeholder="Email" required>
+
+            <p class="form-question">Will you be attending?</p>
+
+            <div class="attendance">
+              <label>
+                <input type="radio" name="attendance" value="Accepts" required>
+                <span>Accepts</span>
+              </label>
+
+              <label>
+                <input type="radio" name="attendance" value="Declines">
+                <span>Declines</span>
+              </label>
+            </div>
+
+            <textarea id="guestMessage" placeholder="Message"></textarea>
+
+            <button type="submit">Send Response</button>
+          </form>
+
+          <div class="success-message">
+            Thank you for your response ♡
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
